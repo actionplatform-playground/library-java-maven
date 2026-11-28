@@ -1,0 +1,18 @@
+[project]
+name = "library-java-maven"
+type = "library"
+stack = "java"
+template = "maven"
+ci = "github"
+language = "java"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-java-maven"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
